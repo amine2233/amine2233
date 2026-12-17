@@ -59,7 +59,7 @@ Mobile & backend developer at **[Intech Consulting](http://intech-consulting.fr)
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amine2233&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amine2233&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amine2233&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
 </p>
 
